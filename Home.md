@@ -1,1 +1,1 @@
-Welcome to the dumo wiki!
+모두 + 메모 = 두모
