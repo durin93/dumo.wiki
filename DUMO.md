@@ -2,7 +2,7 @@
 사용 프로그램
 - spring boot, handlebars, mysql, hibernate ...
 
-## 구현기능(모든 기능 AJAX, RESTCONTROLLER)
+## 구현기능(모든 기능 ajax, RestController)
 - 메모(CRUD)
 - 메모의 라벨 기능(CRUD)
 - 스티키처럼 메모위치 이동 및 저장 가능(고장나서 수정중)
