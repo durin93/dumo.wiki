@@ -1,6 +1,6 @@
 ### 모두 + 메모 = 두모
 
-###구현기능(모든 기능 AJAX, RESTFUL API)
+## 구현기능(모든 기능 AJAX, RESTFUL API)
 - 메모(CRUD)
 - 메모의 라벨 기능(CRUD)
 - 링크메모(CRUD)
