@@ -1,4 +1,4 @@
-# 모두 + 메모 = 두모
+# DUMO (모두 + 메모 = 두모)
 사용 프로그램
 - spring boot, handlebars, mysql, hibernate ...
 
